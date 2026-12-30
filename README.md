@@ -1,12 +1,14 @@
 📋 Building
 
 - 📕 [tesourofieis](https://tesourofieis.com) Catholic texts
-- 🦉 [mohshoo](https://mohshoo.com) Learning drive
-- 📈 [bursa](https://bursa.mohshoo.com) Stock portfolio
-- 🏰 [castelo](https://castelo.mohshoo.com) Learning with pdf notes, questionnaires, and a pair
-- [ghsync](https://github.com/ofrades/ghsync) Stow alternative to manage files
+- 🦉 [mohshoo](https://mohshoo.com) School
+- [cohors](https://ofrades/cohors) Board for agents
 
 📁 Archived
+
+- [ghsync](https://github.com/ofrades/ghsync) Stow alternative to manage files
+- 🏰 [castelo](https://castelo.mohshoo.com) Learning with pdf notes, questionnaires, and a pair
+- 📈 [bursa](https://bursa.mohshoo.com) Stock portfolio
 - 💰️ [pi-modus](https://github.com/ofrades/pi-modus) Amp like AI models and subagents switching
 - 🗝️ [lock](https://github.com/ofrades/lock) WIP Chain attack safety layer
 - [oconto](https://oconto.pages.dev) autoresearch, gtp-5.4 verse book
